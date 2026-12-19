@@ -1,0 +1,278 @@
+{
+  "name": "noname",
+  "author": "CATEIN",
+  "version": "1.0.0",
+  "description": "Your watch, in plain yellow packaging. Bilingual, generic, and no name.",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
+  },
+  "pebble": {
+    "displayName": "no name",
+    "uuid": "d9e46488-d419-4140-a5e1-3d1a46f23ba1",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "Product",
+      "SimpleCheck",
+      "Starburst",
+      "HideFrench",
+      "CustomName",
+      "CustomNameFr",
+      "SongOverride",
+      "DateAboveTime",
+      "SongTitle",
+      "SongArtist",
+      "SongPlaying"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true
+        },
+        {
+          "type": "font",
+          "name": "FONT_TAB_20",
+          "file": "fonts/texgyreheros-bold.otf",
+          "characterRegex": "[ aemno]",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_TAB_22",
+          "file": "fonts/texgyreheros-bold.otf",
+          "characterRegex": "[ aemno]",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_TAB_14",
+          "file": "fonts/texgyreheros-bold.otf",
+          "characterRegex": "[ aemno]",
+          "targetPlatforms": [
+            "flint"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_REG_10",
+          "file": "fonts/texgyreheros-regular.otf",
+          "characterRegex": "[\u00ae]",
+          "targetPlatforms": [
+            "emery",
+            "gabbro",
+            "flint"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_NAME_24",
+          "file": "fonts/texgyreheros-bold.otf",
+          "characterRegex": "[ -~\u00a0-\u017f\u2013\u2014\u2018\u2019\u201c\u201d\u2026]",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_NAME_27",
+          "file": "fonts/texgyreheros-bold.otf",
+          "characterRegex": "[ -~\u00a0-\u017f\u2013\u2014\u2018\u2019\u201c\u201d\u2026]",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_NAME_18",
+          "file": "fonts/texgyreheros-bold.otf",
+          "characterRegex": "[ -~\u00a0-\u017f\u2013\u2014\u2018\u2019\u201c\u201d\u2026]",
+          "targetPlatforms": [
+            "flint"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_SMALL_16",
+          "file": "fonts/texgyreheros-regular.otf",
+          "characterRegex": "[ -~\u00a0-\u017f\u2013\u2014\u2018\u2019\u201c\u201d\u2026]",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_SMALL_18",
+          "file": "fonts/texgyreheros-regular.otf",
+          "characterRegex": "[ -~\u00a0-\u017f\u2013\u2014\u2018\u2019\u201c\u201d\u2026]",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_SMALL_13",
+          "file": "fonts/texgyreheros-regular.otf",
+          "characterRegex": "[ -~\u00a0-\u017f\u2013\u2014\u2018\u2019\u201c\u201d\u2026]",
+          "targetPlatforms": [
+            "flint"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_TIME_54",
+          "file": "fonts/texgyreheros-bold.otf",
+          "characterRegex": "[0-9:]",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_TIME_52",
+          "file": "fonts/texgyreheros-bold.otf",
+          "characterRegex": "[0-9:]",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_TIME_40",
+          "file": "fonts/texgyreheros-bold.otf",
+          "characterRegex": "[0-9:]",
+          "targetPlatforms": [
+            "flint"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_UNIT_24",
+          "file": "fonts/texgyreheros-bold.otf",
+          "characterRegex": "[apm]",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_UNIT_26",
+          "file": "fonts/texgyreheros-bold.otf",
+          "characterRegex": "[apm]",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_UNIT_18",
+          "file": "fonts/texgyreheros-bold.otf",
+          "characterRegex": "[apm]",
+          "targetPlatforms": [
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_SIMPLE_CHECK_EMERY",
+          "file": "images/simple_check_emery.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_SIMPLE_CHECK_GABBRO",
+          "file": "images/simple_check_gabbro.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_SIMPLE_CHECK_FLINT",
+          "file": "images/simple_check_flint.png",
+          "targetPlatforms": [
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_SIMPLE_CHECK_SMALL_EMERY",
+          "file": "images/simple_check_small_emery.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_SIMPLE_CHECK_SMALL_GABBRO",
+          "file": "images/simple_check_small_gabbro.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_SIMPLE_CHECK_SMALL_FLINT",
+          "file": "images/simple_check_small_flint.png",
+          "targetPlatforms": [
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_SIMPLE_CHECK_TINY_EMERY",
+          "file": "images/simple_check_tiny_emery.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_SIMPLE_CHECK_TINY_GABBRO",
+          "file": "images/simple_check_tiny_gabbro.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_SIMPLE_CHECK_TINY_FLINT",
+          "file": "images/simple_check_tiny_flint.png",
+          "targetPlatforms": [
+            "flint"
+          ]
+        }
+      ]
+    },
+    "capabilities": [
+      "configurable"
+    ],
+    "usesPermissions": [
+      {
+        "name": "ReadMusic",
+        "reason": "To use the song playing on your phone as the product name",
+        "required": false
+      }
+    ]
+  }
+}
