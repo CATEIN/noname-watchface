@@ -6,6 +6,8 @@ the date beside it, the product name in English and French, and the time
 down in the bottom-left corner where the net weight goes (am/pm set like the
 unit).
 
+**[Get it on the Pebble app store](https://apps.rePebble.com/95d853854b714d9a80f5d493)**
+
 | Pebble Time 2 (emery) | Pebble Round 2 (gabbro) | Pebble 2 Duo (flint) |
 |---|---|---|
 | ![emery](screenshots/emery.png) | ![gabbro](screenshots/gabbro.png) | ![flint](screenshots/flint.png) |
